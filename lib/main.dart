@@ -67,7 +67,7 @@ class _ProductPageState extends State<ProductPage> {
 
     showDialog(
       context: context,
-      builder: (_) {
+      builder: () {
         return AlertDialog(
           title: const Text("Edit Product"),
           content: TextField(
